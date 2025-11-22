@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    text-align: center;
+}
+
+header a {
+    color: rgb(168, 32, 8);
+    font-size: 30px;
+    font-weight: 800;
+}
+
+body {
+    font-family: garamond;
+    background: #885d2c;
+    line-height: 1.6;
+    font-size: 20px;
+}
+
+merch-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.merch-item {
+    border: none;
+    border-radius: 1px;
+    padding: 1rem;
+    transition: all 0.3s ease;
+}
+
+.merch-item img {
+    margin: 0 auto;
+
+}
+
+.merch-item h3,
+p {
+    text-align: center;
+}
+
+.merch-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(255, 68, 68, 0.2);
+}
+
+.merch-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.calculate {
+    text-align: center;
+    background: rgb(209, 209, 209);
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+.result h3 {
+    text-align: center;
+}
+
+.choice {
+    margin-bottom: 1rem;
+}
+
+
+.cl-button {
+    background: linear-gradient(100deg, red, yellow);
+    color: rgb(0, 0, 0);
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(255, 68, 68, 0.3);
+}
+
+button:active {
+    transform: translateY(-1px);
+}
+
+button.pulse {
+    animation: pulse 0.5s ease;
+}
+
+img {
+    display: block;
+    width: auto;
+    height: auto;
+    border-radius: 10px;
+    max-width: 250px;
+}
